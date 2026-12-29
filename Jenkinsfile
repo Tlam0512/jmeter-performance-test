@@ -1,6 +1,8 @@
-
+```groovy
 pipeline {
-    agent any
+    agent {
+        label 'jmeter-agent'
+    }
 
     options {
         timestamps()
@@ -17,7 +19,6 @@ pipeline {
             steps {
                 sh '''
                     rm -rf results
-
                     mkdir -p results
 
                     jmeter -n \
@@ -54,3 +55,4 @@ pipeline {
         }
     }
 }
+```
