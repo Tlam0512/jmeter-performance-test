@@ -1,4 +1,3 @@
-```groovy
 pipeline {
     agent {
         label 'jmeter-agent'
@@ -55,4 +54,3 @@ pipeline {
         }
     }
 }
-```
